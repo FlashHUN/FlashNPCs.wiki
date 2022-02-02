@@ -7,7 +7,6 @@ NPCs are the core of the mod. Every feature relates to them.
 Creating an NPC is easy. Have an **Npc Editor** item in your hand
 
 ![Npc Editor](https://drive.google.com/uc?export=view&id=16jvbhPpCriKxFb9uMt6Hh2aITMAu90Kv)
-
 and Use it on a block to spawn an NPC on top of it. A GUI will open once you place an NPC, this is what we'll call the **Npc Builder Screen** from now on. You can re-open this GUI by Using the Npc Editor item on an NPC. You can also delete NPCs you missplaced or simply don't want anymore by Attacking them with an Npc Editor.
 
 *Note: I'm going to use the keybind names instead of the actual keybinds themselves in this wiki where applicable. By default, Use = Right Click, Attack = Left Click, Sneak = Shift.*
