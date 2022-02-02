@@ -19,7 +19,9 @@ You can also save up to 20 pre-edited NPCs and later place them in the world wit
 NPCs are unique mobs that after a few seconds automatically teleport back to where they were spawned if they're moved, *currently* cannot ride any other entity and they cannot be damaged unless you have a conflicting mod installed (*people have reported the Epic Fight mod bypassing this*).
 
 ## Customization
+
 ![Npc Builder Screen](https://drive.google.com/uc?export=view&id=1CR9cwD1nvj5emkZ1xXjRjfBhWe-S-zMC)
+
 This is the GUI where you can customize how your NPC looks and behaves.
 
 *Note: While I try to make all of the features players can see localized, everything that only map makers and server owners will see in the mod are staying in English only to avoid confusion with this wiki.*
